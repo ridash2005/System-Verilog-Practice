@@ -3,7 +3,7 @@
 [![Language](https://img.shields.io/badge/Language-SystemVerilog-3377ff?style=for-the-badge&logo=cpu&logoColor=white)](https://en.wikipedia.org/wiki/SystemVerilog)
 [![Simulator](https://img.shields.io/badge/Simulator-Icarus_Verilog-ff6600?style=for-the-badge&logo=vlc&logoColor=white)](http://iverilog.icarus.com/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-00ff00?style=for-the-badge)](https://github.com/ridash2005/RTL-Design/graphs/commit-activity)
+
 
 A collection of high-performance hardware modules and digital design patterns implemented in **SystemVerilog** and **Verilog**. This repository focuses on efficient RTL (Register Transfer Level) design, simulation, and verification of common hardware components.
 
