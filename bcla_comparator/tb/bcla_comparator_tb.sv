@@ -20,7 +20,8 @@
 //   Test 15 - Random Unsigned Stress Test (5000 comparisons)
 //   Test 16 - Random Signed Stress Test (5000 comparisons)
 //
-// Author: Auto-generated
+// Author: Rickarya Das
+// License: MIT
 // Date:   2026-02-21
 //=============================================================================
 

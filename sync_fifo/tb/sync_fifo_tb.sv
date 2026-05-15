@@ -53,7 +53,8 @@
 //   
 //   Sample at negedge between posedge N and N+1 → correct!
 //
-// Author: Auto-generated
+// Author: Rickarya Das
+// License: MIT
 // Date:   2026-02-21
 //=============================================================================
 

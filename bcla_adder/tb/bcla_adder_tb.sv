@@ -19,7 +19,8 @@
 //   Test 14 - Block Boundary Stress (carries crossing 4-bit boundaries)
 //   Test 15 - Random Stress Test (5000 additions)
 //
-// Author: Auto-generated
+// Author: Rickarya Das
+// License: MIT
 // Date:   2026-02-21
 //=============================================================================
 

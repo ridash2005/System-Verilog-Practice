@@ -20,7 +20,8 @@
 //   Test 15 - Busy / Done Handshake Timing
 //   Test 16 - Random Stress Test (300 multiplications)
 //
-// Author: Auto-generated
+// Author: Rickarya Das
+// License: MIT
 // Date:   2026-02-21
 //=============================================================================
 

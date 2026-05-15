@@ -26,7 +26,8 @@
 //   done           - Pulses HIGH for 1 cycle when product is ready
 //   busy           - HIGH while computation is in progress
 //
-// Author: Auto-generated
+// Author: Rickarya Das
+// License: MIT
 // Date:   2026-02-21
 //=============================================================================
 

@@ -24,7 +24,8 @@
 // Parameters:
 //   N - Operand width in bits (default: 8)
 //
-// Author: Auto-generated
+// Author: Rickarya Das
+// License: MIT
 // Date:   2026-02-21
 //=============================================================================
 

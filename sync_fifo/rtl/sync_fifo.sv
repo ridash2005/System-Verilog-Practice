@@ -10,7 +10,8 @@
 //   ALMOST_FULL_THRESHOLD  - Threshold for almost_full flag  (default: FIFO_DEPTH - 2)
 //   ALMOST_EMPTY_THRESHOLD - Threshold for almost_empty flag (default: 2)
 //
-// Author: Auto-generated
+// Author: Rickarya Das
+// License: MIT
 // Date:   2026-02-21
 //=============================================================================
 

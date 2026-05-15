@@ -1,0 +1,20 @@
+# Simulation Artifacts
+*.vcd
+*.vvp
+*.log
+*.pmp
+
+# OS Specific
+.DS_Store
+Thumbs.db
+
+# Project Specific
+sim.vvp
+dump.vcd
+**/out/
+**/work/
+
+# Backup files
+*~
+*.bak
+*.swp

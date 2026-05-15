@@ -19,7 +19,8 @@
 //   Test 14 - Back-to-Back Operations
 //   Test 15 - Random Stress Test (200 multiplications)
 //
-// Author: Auto-generated
+// Author: Rickarya Das
+// License: MIT
 // Date:   2026-02-21
 //=============================================================================
 

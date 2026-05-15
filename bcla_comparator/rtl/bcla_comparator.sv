@@ -39,7 +39,8 @@
 // Outputs: A_eq_B, A_gt_B, A_lt_B (unsigned)
 //          A_gt_B_signed, A_lt_B_signed (signed/2's complement)
 //
-// Author: Auto-generated
+// Author: Rickarya Das
+// License: MIT
 // Date:   2026-02-21
 //=============================================================================
 

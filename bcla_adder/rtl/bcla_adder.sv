@@ -33,7 +33,8 @@
 // Block-level lookahead:
 //   C[i+1] = GG[i] | (GP[i] & C[i])   — expanded to remove ripple
 //
-// Author: Auto-generated
+// Author: Rickarya Das
+// License: MIT
 // Date:   2026-02-21
 //=============================================================================
 
